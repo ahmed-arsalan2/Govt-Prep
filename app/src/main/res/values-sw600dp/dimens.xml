@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablet overrides — smallest width ≥ 600 dp -->
+<resources>
+
+    <!-- Spacing -->
+    <dimen name="spacing_xs">6dp</dimen>
+    <dimen name="spacing_sm">12dp</dimen>
+    <dimen name="spacing_md">24dp</dimen>
+    <dimen name="spacing_lg">32dp</dimen>
+    <dimen name="spacing_xl">48dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_radius">18dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_margin">10dp</dimen>
+
+    <!-- Dashboard -->
+    <dimen name="dashboard_card_height">180dp</dimen>
+    <dimen name="header_height">160dp</dimen>
+
+    <!-- Badges -->
+    <dimen name="badge_size">64dp</dimen>
+
+    <!-- Buttons -->
+    <dimen name="btn_height">60dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_caption">14sp</dimen>
+    <dimen name="text_small">13sp</dimen>
+
+</resources>

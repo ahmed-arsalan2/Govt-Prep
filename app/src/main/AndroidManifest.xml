@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.learningsession1">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LearningSession1">
+
+        <!-- Splash — launcher, noHistory removes it from back stack -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:noHistory="true"
+            android:theme="@style/Theme.LearningSession1.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Dashboard -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden" />
+
+        <!-- Subject List -->
+        <activity
+            android:name=".SubjectListActivity"
+            android:exported="false"
+            android:parentActivityName=".DashboardActivity" />
+
+        <!-- Topic -->
+        <activity
+            android:name=".TopicActivity"
+            android:exported="false"
+            android:parentActivityName=".SubjectListActivity"
+            android:windowSoftInputMode="stateHidden" />
+
+        <!-- Mock Test -->
+        <activity
+            android:name=".MockTestActivity"
+            android:exported="false"
+            android:parentActivityName=".TopicActivity" />
+
+        <!-- Notes -->
+        <activity
+            android:name=".NotesActivity"
+            android:exported="false"
+            android:parentActivityName=".DashboardActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+
+</manifest>

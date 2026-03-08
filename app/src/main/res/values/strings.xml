@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LearningSession1</string>
+    <string name="splash_tagline">Your Government Exam Companion</string>
+    <string name="dashboard_welcome">Welcome Back!</string>
+    <string name="dashboard_subtitle">Ready to crack your exam today?</string>
+    <string name="subject_list_subtitle">Select a subject to begin practising</string>
+    <string name="search_topics_hint">Search topics…</string>
+    <string name="add_note">Add Note</string>
+    <string name="action_search">Search</string>
+    <string name="action_settings">Settings</string>
+</resources>
